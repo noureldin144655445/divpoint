@@ -1,0 +1,232 @@
+/**
+ * ثيم الإلكترونيات
+ * المسار: assets/css/themes/electronics.css
+ * الوصف: تصميم عصري وجذاب لمتاجر الإلكترونيات
+ */
+
+:root {
+    /* ===== الألوان الأساسية ===== */
+    --theme-primary: #007bff;
+    --theme-secondary: #0056b3;
+    --theme-accent: #00b4d8;
+    --theme-gradient: linear-gradient(135deg, #0a1628 0%, #0d1f3c 50%, #0a1628 100%);
+    
+    /* ===== ألوان إضافية ===== */
+    --theme-light: #e8f4fd;
+    --theme-dark: #0a1628;
+    --theme-glow: #00b4d8;
+}
+
+/* ===== القائمة الجانبية ===== */
+.sidebar {
+    background: var(--theme-gradient);
+    box-shadow: 2px 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.sidebar-header .logo {
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(0, 180, 216, 0.3);
+}
+
+.sidebar-header .logo span {
+    color: var(--theme-accent);
+}
+
+.sidebar-header .subtitle {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.sidebar-header .user-info .name {
+    color: #ffffff;
+}
+
+.sidebar-header .user-info .role {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.sidebar-menu .menu-label {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-menu li a {
+    color: rgba(255, 255, 255, 0.6);
+    transition: all 0.3s ease;
+}
+
+.sidebar-menu li a:hover {
+    background: rgba(0, 180, 216, 0.1);
+    color: #ffffff;
+    border-right-color: var(--theme-accent);
+    box-shadow: inset 0 0 30px rgba(0, 180, 216, 0.05);
+}
+
+.sidebar-menu li a.active {
+    background: rgba(0, 180, 216, 0.15);
+    color: #ffffff;
+    border-right-color: var(--theme-accent);
+    box-shadow: inset 0 0 30px rgba(0, 180, 216, 0.08);
+}
+
+.sidebar-menu li a i {
+    color: var(--theme-accent);
+}
+
+.sidebar-menu li a .badge {
+    background: var(--theme-accent);
+    color: #0a1628;
+}
+
+.sidebar-footer {
+    color: rgba(255, 255, 255, 0.2);
+    border-top-color: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== الأزرار ===== */
+.btn-primary {
+    background: var(--theme-primary);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+.btn-primary:hover {
+    background: var(--theme-secondary);
+    box-shadow: 0 4px 25px rgba(0, 123, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-accent {
+    background: var(--theme-accent);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
+}
+.btn-accent:hover {
+    background: #0098b8;
+    box-shadow: 0 4px 25px rgba(0, 180, 216, 0.5);
+    transform: translateY(-2px);
+}
+
+/* ===== البطاقات ===== */
+.card {
+    border: 1px solid rgba(0, 180, 216, 0.1);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 30px rgba(0, 180, 216, 0.1);
+    border-color: rgba(0, 180, 216, 0.2);
+}
+
+.card-title .icon {
+    background: var(--theme-primary);
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* ===== الجداول ===== */
+table thead {
+    background: var(--theme-light);
+}
+
+table th {
+    color: var(--theme-dark);
+    border-bottom: 2px solid var(--theme-primary);
+}
+
+table tbody tr:hover {
+    background: rgba(0, 180, 216, 0.05);
+}
+
+/* ===== الإحصائيات ===== */
+.stat-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 1px solid rgba(0, 180, 216, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 30px rgba(0, 180, 216, 0.15);
+    border-color: var(--theme-accent);
+}
+
+.stat-card .icon {
+    font-size: 32px;
+    color: var(--theme-primary);
+}
+
+.stat-card .number {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--theme-dark);
+}
+
+.stat-card .label {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+/* ===== النماذج ===== */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--theme-accent);
+    box-shadow: 0 0 0 3px rgba(0, 180, 216, 0.1);
+}
+
+/* ===== الشارات ===== */
+.badge-primary {
+    background: var(--theme-primary);
+    color: #fff;
+}
+
+.badge-accent {
+    background: var(--theme-accent);
+    color: #fff;
+}
+
+/* ===== الروابط ===== */
+a {
+    color: var(--theme-primary);
+}
+a:hover {
+    color: var(--theme-secondary);
+}
+
+/* ===== التوست ===== */
+.toast {
+    border-right-color: var(--theme-accent) !important;
+}
+
+/* ===== نقطة البيع ===== */
+.product-card:hover {
+    border-color: var(--theme-accent);
+    box-shadow: 0 4px 20px rgba(0, 180, 216, 0.15);
+}
+
+.product-card .price {
+    color: var(--theme-primary);
+}
+
+/* ===== الفواتير ===== */
+.invoice-header {
+    border-bottom-color: var(--theme-primary);
+}
+
+.invoice-header h1 {
+    color: var(--theme-dark);
+}
+
+/* ===== التحميل ===== */
+.loading-spinner {
+    border-top-color: var(--theme-accent);
+}
+
+/* ===== التجاوب ===== */
+@media (max-width: 768px) {
+    .stat-card .number {
+        font-size: 22px;
+    }
+}

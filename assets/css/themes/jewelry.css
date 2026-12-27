@@ -1,0 +1,41 @@
+/**
+ * ثيم المجوهرات
+ * المسار: assets/css/themes/jewelry.css
+ */
+
+:root {
+    --theme-primary: #ffc107;
+    --theme-secondary: #e0a800;
+    --theme-accent: #ff6f00;
+    --theme-gradient: linear-gradient(135deg, #1a1a2e 0%, #2d1b69 50%, #1a1a2e 100%);
+}
+
+.sidebar {
+    background: var(--theme-gradient);
+}
+
+.sidebar-header .logo span {
+    color: var(--theme-primary);
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li a.active {
+    border-right-color: var(--theme-primary);
+    background: rgba(255, 193, 7, 0.1);
+}
+
+.btn-primary {
+    background: var(--theme-primary);
+    color: #000;
+}
+.btn-primary:hover {
+    background: var(--theme-secondary);
+    color: #000;
+}
+
+.stat-card .icon {
+    color: var(--theme-primary);
+}
+.stat-card .number {
+    color: var(--theme-primary);
+}

@@ -1,0 +1,40 @@
+/**
+ * ثيم الكافيهات
+ * المسار: assets/css/themes/cafe.css
+ */
+
+:root {
+    --theme-primary: #28a745;
+    --theme-secondary: #218838;
+    --theme-accent: #ffc107;
+    --theme-gradient: linear-gradient(135deg, #1a3c2a 0%, #2d5a3d 50%, #1a3c2a 100%);
+}
+
+.sidebar {
+    background: var(--theme-gradient);
+}
+
+.sidebar-header .logo span {
+    color: var(--theme-primary);
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li a.active {
+    border-right-color: var(--theme-primary);
+    background: rgba(40, 167, 69, 0.1);
+}
+
+.btn-primary {
+    background: var(--theme-primary);
+    color: #fff;
+}
+.btn-primary:hover {
+    background: var(--theme-secondary);
+}
+
+.stat-card .icon {
+    color: var(--theme-primary);
+}
+.stat-card .number {
+    color: var(--theme-primary);
+}

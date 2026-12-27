@@ -1,0 +1,289 @@
+/**
+ * ثيم الصيدليات
+ * المسار: assets/css/themes/pharmacy.css
+ * الوصف: تصميم نقي ومريح لمتاجر الصيدليات
+ */
+
+:root {
+    /* ===== الألوان الأساسية ===== */
+    --theme-primary: #28a745;
+    --theme-secondary: #1e7e34;
+    --theme-accent: #17a2b8;
+    --theme-gradient: linear-gradient(135deg, #0a2818 0%, #0d3d2a 50%, #0a2818 100%);
+    
+    /* ===== ألوان إضافية ===== */
+    --theme-light: #e8f5e9;
+    --theme-dark: #0a2818;
+    --theme-glow: #28a745;
+    --theme-heart: #e74c3c;
+}
+
+/* ===== القائمة الجانبية ===== */
+.sidebar {
+    background: var(--theme-gradient);
+    box-shadow: 2px 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.sidebar-header .logo {
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(40, 167, 69, 0.3);
+}
+
+.sidebar-header .logo span {
+    color: var(--theme-primary);
+}
+
+.sidebar-header .subtitle {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.sidebar-header .user-info .name {
+    color: #ffffff;
+}
+
+.sidebar-header .user-info .role {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.sidebar-menu .menu-label {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-menu li a {
+    color: rgba(255, 255, 255, 0.6);
+    transition: all 0.3s ease;
+}
+
+.sidebar-menu li a:hover {
+    background: rgba(40, 167, 69, 0.1);
+    color: #ffffff;
+    border-right-color: var(--theme-primary);
+    box-shadow: inset 0 0 30px rgba(40, 167, 69, 0.05);
+}
+
+.sidebar-menu li a.active {
+    background: rgba(40, 167, 69, 0.15);
+    color: #ffffff;
+    border-right-color: var(--theme-primary);
+    box-shadow: inset 0 0 30px rgba(40, 167, 69, 0.08);
+}
+
+.sidebar-menu li a i {
+    color: var(--theme-primary);
+}
+
+.sidebar-menu li a .badge {
+    background: var(--theme-heart);
+    color: #ffffff;
+}
+
+.sidebar-footer {
+    color: rgba(255, 255, 255, 0.2);
+    border-top-color: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== الأزرار ===== */
+.btn-primary {
+    background: var(--theme-primary);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+.btn-primary:hover {
+    background: var(--theme-secondary);
+    box-shadow: 0 4px 25px rgba(40, 167, 69, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-accent {
+    background: var(--theme-accent);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(23, 162, 184, 0.3);
+}
+.btn-accent:hover {
+    background: #138496;
+    box-shadow: 0 4px 25px rgba(23, 162, 184, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-heart {
+    background: var(--theme-heart);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+.btn-heart:hover {
+    background: #c0392b;
+    box-shadow: 0 4px 25px rgba(231, 76, 60, 0.5);
+    transform: translateY(-2px);
+}
+
+/* ===== البطاقات ===== */
+.card {
+    border: 1px solid rgba(40, 167, 69, 0.1);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 30px rgba(40, 167, 69, 0.1);
+    border-color: rgba(40, 167, 69, 0.2);
+}
+
+.card-title .icon {
+    background: var(--theme-primary);
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(40, 167, 69, 0.3);
+}
+
+/* ===== الجداول ===== */
+table thead {
+    background: var(--theme-light);
+}
+
+table th {
+    color: var(--theme-dark);
+    border-bottom: 2px solid var(--theme-primary);
+}
+
+table tbody tr:hover {
+    background: rgba(40, 167, 69, 0.05);
+}
+
+/* ===== الإحصائيات ===== */
+.stat-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 1px solid rgba(40, 167, 69, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 30px rgba(40, 167, 69, 0.15);
+    border-color: var(--theme-primary);
+}
+
+.stat-card .icon {
+    font-size: 32px;
+    color: var(--theme-primary);
+}
+
+.stat-card .number {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--theme-dark);
+}
+
+.stat-card .label {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+/* ===== النماذج ===== */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--theme-primary);
+    box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.1);
+}
+
+/* ===== الشارات ===== */
+.badge-primary {
+    background: var(--theme-primary);
+    color: #fff;
+}
+
+.badge-accent {
+    background: var(--theme-accent);
+    color: #fff;
+}
+
+.badge-heart {
+    background: var(--theme-heart);
+    color: #fff;
+}
+
+/* ===== الروابط ===== */
+a {
+    color: var(--theme-primary);
+}
+a:hover {
+    color: var(--theme-secondary);
+}
+
+/* ===== التوست ===== */
+.toast {
+    border-right-color: var(--theme-primary) !important;
+}
+
+/* ===== نقطة البيع ===== */
+.product-card:hover {
+    border-color: var(--theme-primary);
+    box-shadow: 0 4px 20px rgba(40, 167, 69, 0.15);
+}
+
+.product-card .price {
+    color: var(--theme-primary);
+}
+
+/* ===== الفواتير ===== */
+.invoice-header {
+    border-bottom-color: var(--theme-primary);
+}
+
+.invoice-header h1 {
+    color: var(--theme-dark);
+}
+
+/* ===== تنبيهات الأدوية ===== */
+.medicine-alert {
+    border-right: 4px solid var(--theme-heart);
+    background: #fef3f2;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.medicine-alert .title {
+    color: var(--theme-heart);
+    font-weight: bold;
+}
+
+.medicine-alert .description {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ===== تاريخ الانتهاء ===== */
+.expiry-warning {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: #856404;
+}
+
+.expiry-danger {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: #721c24;
+}
+
+/* ===== التحميل ===== */
+.loading-spinner {
+    border-top-color: var(--theme-primary);
+}
+
+/* ===== التجاوب ===== */
+@media (max-width: 768px) {
+    .stat-card .number {
+        font-size: 22px;
+    }
+    
+    .medicine-alert {
+        padding: 10px 12px;
+    }
+}

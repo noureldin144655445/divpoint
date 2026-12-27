@@ -1,0 +1,108 @@
+/**
+ * تنسيق الكتابة من اليمين لليسار
+ * المسار: assets/css/rtl.css
+ */
+
+body,
+html {
+    direction: rtl;
+    text-align: right;
+}
+
+.sidebar {
+    right: 0;
+    left: auto;
+}
+
+.sidebar-menu li a {
+    border-right: 3px solid transparent;
+    border-left: none;
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li a.active {
+    border-right-color: #e74c3c;
+}
+
+.main-content {
+    margin-right: 250px;
+    margin-left: 0;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        right: -250px;
+        left: auto;
+    }
+
+    .sidebar.active {
+        right: 0;
+    }
+
+    .main-content {
+        margin-right: 0;
+    }
+
+    .main-content.shifted {
+        margin-right: 250px;
+    }
+
+    .hamburger {
+        right: 10px;
+        left: auto;
+    }
+}
+
+/* ===== تنسيق النماذج ===== */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    text-align: right;
+}
+
+/* ===== تنسيق الجداول ===== */
+table th,
+table td {
+    text-align: right;
+}
+
+/* ===== تنسيق المودال ===== */
+.modal-header {
+    direction: rtl;
+}
+
+.modal-close {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+/* ===== تنسيق الإشعارات ===== */
+#toast-container {
+    right: 20px;
+    left: auto;
+}
+
+.toast {
+    border-right: 4px solid var(--success-color);
+    border-left: none;
+}
+
+/* ===== تنسيق البطاقات ===== */
+.card-title {
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* ===== تنسيق الأزرار ===== */
+.btn {
+    direction: rtl;
+}
+
+.btn-group {
+    flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+    .btn-group {
+        flex-direction: column-reverse;
+    }
+}

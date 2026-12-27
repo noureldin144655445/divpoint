@@ -1,0 +1,45 @@
+/**
+ * الثيم الافتراضي
+ * المسار: assets/css/themes/default.css
+ */
+
+:root {
+    --theme-primary: #1a1a2e;
+    --theme-secondary: #2d2d4a;
+    --theme-accent: #e74c3c;
+    --theme-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.sidebar {
+    background: var(--theme-gradient);
+}
+
+.sidebar-header .logo {
+    color: #fff;
+}
+
+.sidebar-header .logo span {
+    color: var(--theme-accent);
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li a.active {
+    border-right-color: var(--theme-accent);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.btn-primary {
+    background: var(--theme-primary);
+    color: #fff;
+}
+.btn-primary:hover {
+    background: var(--theme-secondary);
+}
+
+.btn-accent {
+    background: var(--theme-accent);
+    color: #fff;
+}
+.btn-accent:hover {
+    background: #c0392b;
+}

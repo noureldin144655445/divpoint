@@ -1,0 +1,40 @@
+/**
+ * ثيم المطاعم
+ * المسار: assets/css/themes/restaurant.css
+ */
+
+:root {
+    --theme-primary: #dc3545;
+    --theme-secondary: #c82333;
+    --theme-accent: #ffc107;
+    --theme-gradient: linear-gradient(135deg, #2d1b0e 0%, #4a2c1a 50%, #2d1b0e 100%);
+}
+
+.sidebar {
+    background: var(--theme-gradient);
+}
+
+.sidebar-header .logo span {
+    color: var(--theme-primary);
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li a.active {
+    border-right-color: var(--theme-primary);
+    background: rgba(220, 53, 69, 0.1);
+}
+
+.btn-primary {
+    background: var(--theme-primary);
+    color: #fff;
+}
+.btn-primary:hover {
+    background: var(--theme-secondary);
+}
+
+.stat-card .icon {
+    color: var(--theme-primary);
+}
+.stat-card .number {
+    color: var(--theme-primary);
+}
